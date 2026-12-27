@@ -1,0 +1,6 @@
+{
+  "name": "llm-pedal-attack",
+  "private": true,
+  "description": "The AssemblyScript compiler, same version as VibePlugin uses",
+  "dependencies": { "assemblyscript": "0.27.37" }
+}

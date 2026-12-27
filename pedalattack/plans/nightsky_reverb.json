@@ -1,0 +1,19 @@
+{
+  "pedal": "nightsky",
+  "about": "Plain reverb only: dry off, modulation, shimmer, glimmer and drive off. One knob moves at a time.",
+  "base": {
+    "bypass": 1, "mix_reverb": 100, "mix_dry": 0, "mod_depth": 0, "decay_predelay": 0, "decay_length": 64,
+    "decay_texture": 1, "decay_size": 64, "decay_quantize": 0, "tone_lowcut": 0, "tone_highcut": 127,
+    "tone_filter": 0, "tone_q": 0, "voice_shimmer_level": 0, "voice_glimmer": 0, "voice_drive": 0,
+    "freeze": 0, "morph": 0, "seq_mode": 0
+  },
+  "settings": [
+    {"name": "centre"},
+    {"name": "length_short", "set": {"decay_length": 30}},
+    {"name": "length_long", "set": {"decay_length": 100}},
+    {"name": "size_small", "set": {"decay_size": 25}},
+    {"name": "size_big", "set": {"decay_size": 105}},
+    {"name": "texture_sparse", "set": {"decay_texture": 0}},
+    {"name": "texture_diffuse", "set": {"decay_texture": 2}}
+  ]
+}

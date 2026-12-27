@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-pedal-attack"
+version = "0.1.0"
+description = "Brute-force an effect pedal's algorithm with Claude and get a VibePlugin / Klanghafen plugin"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["mido>=1.3", "python-rtmidi>=1.5", "numpy", "scipy>=1.11", "wasmtime>=25", "sounddevice>=0.4", "soundfile>=0.12"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+llm-pedal-attack = "pedalattack.cli:main"
+
+[tool.setuptools]
+packages = ["pedalattack", "pedalattack.pedals", "pedalattack.attack", "pedalattack.dsp", "pedalattack.gui"]
+
+[tool.setuptools.package-data]
+pedalattack = ["plans/*.json", "seeds/*.ts"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
